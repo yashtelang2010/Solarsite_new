@@ -6,3 +6,11 @@ scan_cache.pkl
 .env
 *credential*.json
 *.zip
+
+# SolarSite application
+node_modules/
+frontend/dist/
+*.tar.gz
+*.tif
+*.tiff
+*.db

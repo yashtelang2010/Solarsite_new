@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --color-ink: #14231f; --color-muted: #5d6b66; --color-line: #d9dfdc; --color-wash: #f3f6f4;
+  --color-pine: #123c33; --color-pine-2: #1d5a4c; --color-sun: #f2a93b; --color-bar: #b45f06;
+}
+html, body, #root { height: 100%; }
+body { color: var(--color-ink); background: var(--color-wash); font-size: 14px; }
+button:not(:disabled) { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--color-pine-2); outline-offset: 2px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border-radius: 6px; padding: 7px 12px; font-weight: 600; border: 1px solid var(--color-line); background: #fff; white-space: nowrap; }
+.btn:hover:not(:disabled) { background: var(--color-wash); }
+.btn:disabled { opacity: .5; }
+.btn-main { background: var(--color-pine); border-color: var(--color-pine); color: #fff; }
+.btn-main:hover:not(:disabled) { background: var(--color-pine-2); }
+.field { width: 100%; border: 1px solid #b9c4bf; border-radius: 6px; padding: 6px 9px; background: #fff; }
+.leaflet-container { font: inherit; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
